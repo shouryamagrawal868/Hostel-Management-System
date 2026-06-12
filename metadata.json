@@ -1,0 +1,6 @@
+{
+  "name": "Hostel Management System Dashboard",
+  "description": "A comprehensive Hostel Management System with Student and Warden dashboards. Features include gate pass requests, complaints register, room booking visualization, mess tracking, and fee simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
